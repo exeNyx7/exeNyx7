@@ -14,7 +14,7 @@ exeNyx7@github:~$ ./whoami.sh
 ```
  _____________________________________
 < Welcome to my personal GitHub page! />
-< for more details visit: https://dawood-qamar.vercel.app/ />
+< for more details visit: https://nyx-portfolio.web.app/ />
  ------------------------------------- 
         \   ^__^
          \  (oo)\_______
