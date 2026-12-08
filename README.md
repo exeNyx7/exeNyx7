@@ -5,23 +5,6 @@
 
 
 
-```console
-exeNyx7@github:~$ ./whoami.sh
-```
-<h3 align="left">&lt;/&gt; Welcome </h3> 
-
-
-```
- _____________________________________
-< Welcome to my personal GitHub page! />
-< for more details visit: https://nyx-portfolio.web.app/ />
- ------------------------------------- 
-        \   ^__^
-         \  (oo)\_______
-            (__)\       )\/\
-                ||----w |
-                ||     ||
-```
 
 
 
