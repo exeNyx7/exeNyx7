@@ -1,10 +1,8 @@
-
 <div align="center">
     <br><br>
-    <br><br>
+
 <h2 align="center">&lt;/&gt; Stats & Activity</h2>
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=exeNyx7&theme=nord_dark&layout=compact" />
-    <br>
     <br>
 </div>
 
